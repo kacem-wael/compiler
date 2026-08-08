@@ -1,0 +1,26 @@
+Empiler 10
+Valeurg @1
+:=
+Empiler 20
+Valeurg @2
+:=
+Valeurd @1
+Valeurd @2
+Comparer-si-inf
+Allersifaux Etiq1
+Valeurd @1
+Valeurd @2
++
+Valeurg @1
+:=
+Allera Etiq2
+Etiq1:
+Valeurd @1
+Valeurd @2
+-
+Valeurg @1
+:=
+Etiq2:
+Valeurd @1
+Ecrire
+Halte

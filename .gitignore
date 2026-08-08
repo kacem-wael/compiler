@@ -1,0 +1,16 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+compiler
+
+# Debug files
+*.pdb
+*.ilk
+*.stackdump
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
